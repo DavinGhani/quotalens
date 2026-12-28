@@ -1,0 +1,52 @@
+{
+  "dataset": "IBM Watson Sales-Win-Loss",
+  "total_cleaned_rows": 75978,
+  "split_sizes": {
+    "train": 53184,
+    "val": 11397,
+    "test": 11397
+  },
+  "selected_calibrator": "platt",
+  "holdout_benchmarks": {
+    "baseline_logistic_regression": {
+      "model": "baseline_logistic_regression",
+      "roc_auc": 0.86905,
+      "pr_auc": 0.68349,
+      "log_loss": 0.36139,
+      "brier_score": 0.11456,
+      "ece": 0.01275
+    },
+    "lightgbm_raw": {
+      "model": "lightgbm_raw",
+      "roc_auc": 0.93027,
+      "pr_auc": 0.82029,
+      "log_loss": 0.27367,
+      "brier_score": 0.08458,
+      "ece": 0.01553
+    },
+    "lightgbm_platt": {
+      "model": "lightgbm_platt_calibrated",
+      "roc_auc": 0.93027,
+      "pr_auc": 0.82029,
+      "log_loss": 0.27232,
+      "brier_score": 0.0846,
+      "ece": 0.01234
+    },
+    "lightgbm_isotonic": {
+      "model": "lightgbm_isotonic_calibrated",
+      "roc_auc": 0.93003,
+      "pr_auc": 0.80996,
+      "log_loss": 0.27285,
+      "brier_score": 0.08476,
+      "ece": 0.01119
+    },
+    "production_selected": {
+      "model": "lightgbm_platt_calibrated",
+      "roc_auc": 0.93027,
+      "pr_auc": 0.82029,
+      "log_loss": 0.27232,
+      "brier_score": 0.0846,
+      "ece": 0.01234
+    }
+  }
+}

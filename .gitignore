@@ -1,0 +1,38 @@
+# Excluded project documentation and raw datasets
+docs/
+data/
+
+# Secrets and local environment files
+.env
+.env.local
+.env.*.local
+
+# Local SQLite databases
+local_dev.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Vercel local CLI metadata
+.vercel/
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,51 @@
+Opportunity Number,Region,Route To Market,Competitor Type,Supplies Group,Supplies Subgroup,Opportunity Amount USD,Elapsed Days In Sales Stage,Sales Stage Change Count,Total Days Identified Through Closing,Ratio Days Identified To Total Days,Ratio Days Validated To Total Days,Ratio Days Qualified To Total Days,Client Size By Revenue,Client Size By Employee Count,Revenue From Client Past Two Years
+7316001,Midwest,Reseller,Unknown,Car Accessories,Exterior Accessories,5000,58,2,14,0.0,1.0,0.0,2,2,0
+6076804,Northwest,Fields Sales,Known,Car Accessories,Exterior Accessories,813953,86,4,35,0.173913,0.321739,0.504348,5,3,0
+6711569,Southwest,Reseller,Known,Car Accessories,Replacement Parts,10000,77,2,19,0.0,1.0,0.0,1,1,0
+8339280,Southwest,Fields Sales,Unknown,Car Accessories,Garage & Car Care,25000,17,2,0,0.0,0.0,0.0,1,1,0
+7308735,Southeast,Reseller,Unknown,Car Accessories,Garage & Car Care,80000,62,2,11,0.0,1.0,0.0,1,2,3
+6292102,Mid-Atlantic,Reseller,Unknown,Car Accessories,Exterior Accessories,1000,24,8,9,0.595745,0.170213,0.234043,1,4,0
+6722218,Southwest,Fields Sales,Unknown,Car Accessories,Exterior Accessories,10000,74,3,20,0.536946,0.463054,0.0,1,1,0
+5450781,Mid-Atlantic,Fields Sales,Known,Performance & Non-auto,Motorcycle Parts,40000,90,3,58,0.137221,0.862779,0.0,1,5,0
+7743763,Northeast,Fields Sales,Unknown,Car Accessories,Batteries & Accessories,80000,47,2,8,0.0,0.0,1.0,1,1,4
+8486839,Mid-Atlantic,Reseller,None,Performance & Non-auto,Shelters & RV,15000,13,3,15,0.025974,0.974026,0.0,1,1,0
+8034455,Midwest,Reseller,Unknown,Performance & Non-auto,Motorcycle Parts,3500,31,5,14,0.0,0.049296,0.007042,1,1,0
+6840536,Southwest,Reseller,Unknown,Performance & Non-auto,Shelters & RV,60000,44,2,46,0.0,1.0,0.0,1,1,0
+9532982,Midwest,Fields Sales,Known,Performance & Non-auto,Motorcycle Parts,60000,12,2,8,0.0,1.0,0.0,1,1,0
+6961966,Midwest,Fields Sales,None,Car Accessories,Batteries & Accessories,110000,70,2,16,0.0,1.0,0.0,4,4,0
+7451751,Southeast,Fields Sales,Unknown,Car Accessories,Exterior Accessories,75000,46,3,20,0.004975,0.995025,0.0,2,2,0
+6643691,Southwest,Fields Sales,Known,Car Accessories,Replacement Parts,98000,78,3,20,0.0,0.14,0.86,2,1,0
+7658877,Pacific,Fields Sales,None,Performance & Non-auto,Shelters & RV,170516,16,2,42,0.0,1.0,0.0,1,1,0
+7356777,Southwest,Fields Sales,Unknown,Performance & Non-auto,Shelters & RV,155000,53,4,17,1.0,0.0,0.0,1,1,0
+7777088,Mid-Atlantic,Reseller,Unknown,Performance & Non-auto,Performance Parts,20000,45,2,9,0.0,1.0,0.0,1,1,0
+7482439,Mid-Atlantic,Fields Sales,Known,Performance & Non-auto,Motorcycle Parts,30000,29,2,36,0.0,1.0,0.0,3,2,0
+7988222,Northwest,Reseller,Unknown,Car Accessories,Exterior Accessories,581395,23,3,24,0.0,0.279835,0.720165,1,1,0
+8026037,Southwest,Fields Sales,Unknown,Car Accessories,Towing & Hitches,110000,36,2,10,1.0,0.0,0.0,1,1,0
+6080126,Midwest,Fields Sales,Unknown,Car Accessories,Exterior Accessories,60000,76,3,45,0.017817,0.982183,0.0,5,5,0
+6725790,Southwest,Fields Sales,Known,Performance & Non-auto,Shelters & RV,150000,87,2,8,1.0,0.0,0.0,1,1,0
+7478871,Midwest,Fields Sales,Known,Tires & Wheels,Tires & Wheels,150000,50,3,15,0.0,1.0,0.0,2,5,0
+8228449,Pacific,Reseller,Unknown,Car Accessories,Garage & Car Care,31002,37,2,1,0.0,1.0,0.0,1,1,1
+6914963,Mid-Atlantic,Fields Sales,Unknown,Car Accessories,Towing & Hitches,100000,74,5,13,0.515385,0.107692,0.376923,5,3,0
+9720222,Northwest,Fields Sales,Unknown,Tires & Wheels,Tires & Wheels,256578,5,2,9,1.0,0.0,0.0,1,1,0
+5855605,Midwest,Reseller,Unknown,Car Accessories,Garage & Car Care,5000,91,4,38,0.0,1.0,0.0,3,2,0
+9550870,Southeast,Reseller,Unknown,Car Accessories,Garage & Car Care,15000,19,1,0,0.0,0.0,0.0,1,1,0
+8257212,Southwest,Reseller,Unknown,Car Accessories,Interior Accessories,80000,15,5,1,0.0,1.0,0.0,1,1,0
+6840348,Northeast,Reseller,Unknown,Performance & Non-auto,Motorcycle Parts,55000,72,2,17,0.0,1.0,0.0,1,1,0
+7128934,Pacific,Reseller,Unknown,Car Accessories,Garage & Car Care,22800,65,3,15,0.0,0.340136,0.659864,1,2,0
+6820129,Northeast,Fields Sales,None,Car Accessories,Batteries & Accessories,18000,43,5,2,0.733333,0.0,0.266667,3,2,0
+8211925,Southwest,Reseller,Unknown,Car Accessories,Replacement Parts,20000,18,3,12,0.0,1.0,0.0,1,1,0
+8358251,Mid-Atlantic,Reseller,Unknown,Car Accessories,Batteries & Accessories,22000,5,8,28,0.0,1.0,0.0,1,1,4
+7897210,Midwest,Fields Sales,Unknown,Car Accessories,Exterior Accessories,15000,38,2,11,0.0,1.0,0.0,1,1,0
+7915200,Pacific,Reseller,Unknown,Car Accessories,Exterior Accessories,23252,47,2,2,0.0,1.0,0.0,1,1,0
+6982313,Pacific,Fields Sales,None,Car Accessories,Batteries & Accessories,100000,46,4,39,0.691327,0.308673,0.0,1,3,0
+8422979,Northeast,Reseller,Unknown,Car Accessories,Garage & Car Care,75000,7,3,24,0.0,1.0,0.0,1,1,0
+7445412,Northeast,Fields Sales,Known,Performance & Non-auto,Shelters & RV,100000,40,2,27,1.0,0.0,0.0,5,3,0
+8182560,Midwest,Fields Sales,None,Tires & Wheels,Tires & Wheels,150,16,2,24,0.0,1.0,0.0,1,1,0
+8055248,Mid-Atlantic,Reseller,Unknown,Car Accessories,Batteries & Accessories,30000,26,3,19,0.194737,0.805263,0.0,1,1,0
+7974224,Northeast,Reseller,Unknown,Performance & Non-auto,Shelters & RV,300000,18,2,30,0.0,1.0,0.0,1,1,0
+7823759,Midwest,Reseller,Unknown,Car Accessories,Towing & Hitches,20000,35,3,17,0.0,0.005747,0.994253,1,1,0
+7850222,Southeast,Reseller,Unknown,Car Accessories,Garage & Car Care,30000,47,3,4,0.0,0.028571,0.971429,1,1,2
+6759240,Southwest,Fields Sales,Known,Performance & Non-auto,Shelters & RV,250000,72,4,11,0.419048,0.580952,0.0,5,1,0
+9674168,Pacific,Fields Sales,Unknown,Car Accessories,Interior Accessories,256000,3,3,12,0.948276,0.051724,0.0,1,1,0
+6862666,Pacific,Fields Sales,None,Performance & Non-auto,Motorcycle Parts,120000,76,2,12,0.0,1.0,0.0,4,5,0
+7513157,Midwest,Reseller,None,Car Accessories,Replacement Parts,15337,41,4,23,0.0,1.0,0.0,1,2,0

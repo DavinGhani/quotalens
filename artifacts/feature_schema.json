@@ -1,0 +1,118 @@
+{
+  "feature_names": [
+    "elapsed_days_in_sales_stage",
+    "sales_stage_change_count",
+    "total_days_identified_through_closing",
+    "ratio_days_identified",
+    "ratio_days_validated",
+    "ratio_days_qualified",
+    "log_opportunity_amount",
+    "client_size_by_revenue",
+    "client_size_by_employee_count",
+    "revenue_from_client_past_two_years",
+    "region",
+    "route_to_market",
+    "competitor_type",
+    "supplies_group",
+    "supplies_subgroup",
+    "stage_stagnation_ratio",
+    "days_per_stage_change",
+    "late_vs_early_ratio",
+    "deal_to_client_size_ratio",
+    "is_existing_client",
+    "high_stage_churn_flag"
+  ],
+  "categorical_features": [
+    "region",
+    "route_to_market",
+    "competitor_type",
+    "supplies_group",
+    "supplies_subgroup"
+  ],
+  "categorical_mappings": {
+    "Region": {
+      "Mid-Atlantic": 0,
+      "Midwest": 1,
+      "Northeast": 2,
+      "Northwest": 3,
+      "Pacific": 4,
+      "Southeast": 5,
+      "Southwest": 6
+    },
+    "Route To Market": {
+      "Fields Sales": 0,
+      "Other": 1,
+      "Reseller": 2,
+      "Telecoverage": 3,
+      "Telesales": 4
+    },
+    "Competitor Type": {
+      "Known": 0,
+      "None": 1,
+      "Unknown": 2
+    },
+    "Supplies Group": {
+      "Car Accessories": 0,
+      "Car Electronics": 1,
+      "Performance & Non-auto": 2,
+      "Tires & Wheels": 3
+    },
+    "Supplies Subgroup": {
+      "Batteries & Accessories": 0,
+      "Car Electronics": 1,
+      "Exterior Accessories": 2,
+      "Garage & Car Care": 3,
+      "Interior Accessories": 4,
+      "Motorcycle Parts": 5,
+      "Performance Parts": 6,
+      "Replacement Parts": 7,
+      "Shelters & RV": 8,
+      "Tires & Wheels": 9,
+      "Towing & Hitches": 10
+    }
+  },
+  "business_labels": {
+    "elapsed_days_in_sales_stage": "Durasi tertahan di tahap saat ini",
+    "sales_stage_change_count": "Frekuensi perpindahan tahap deal",
+    "total_days_identified_through_closing": "Total usia deal di pipeline",
+    "ratio_days_identified": "Proporsi waktu di tahap Discovery",
+    "ratio_days_validated": "Proporsi waktu di tahap Validation",
+    "ratio_days_qualified": "Proporsi waktu di tahap Qualification",
+    "log_opportunity_amount": "Skala nilai penawaran (USD)",
+    "client_size_by_revenue": "Skala pendapatan perusahaan klien",
+    "client_size_by_employee_count": "Jumlah karyawan perusahaan klien",
+    "revenue_from_client_past_two_years": "Riwayat pendapatan klien 2 tahun terakhir",
+    "region": "Wilayah penjualan (Region)",
+    "route_to_market": "Kanal distribusi penjualan",
+    "competitor_type": "Tekanan kompetitor di deal",
+    "supplies_group": "Kategori lini produk utama",
+    "supplies_subgroup": "Subkategori produk penawaran",
+    "stage_stagnation_ratio": "Rasio stagnasi pada tahap aktif",
+    "days_per_stage_change": "Kecepatan progres antar tahap",
+    "late_vs_early_ratio": "Kematangan progres tahap lanjut vs awal",
+    "deal_to_client_size_ratio": "Rasio nilai deal terhadap ukuran klien",
+    "is_existing_client": "Status akun klien eksisting vs baru",
+    "high_stage_churn_flag": "Indikator perubahan tahap berulang (>= 4x)"
+  },
+  "slider_bounds": {
+    "elapsed_days_in_sales_stage": {
+      "min": 0,
+      "max": 91,
+      "median": 43
+    },
+    "sales_stage_change_count": {
+      "min": 0,
+      "max": 8,
+      "median": 3
+    },
+    "amount_usd": {
+      "min": 1000,
+      "max": 500000,
+      "median": 50000
+    }
+  },
+  "risk_thresholds": {
+    "high_risk_max": 0.35,
+    "watchlist_max": 0.65
+  }
+}

@@ -1,0 +1,15 @@
+docs/
+data/
+colab/
+tests/
+scripts/
+local_dev.db
+*.db
+.env
+.env.*
+.git/
+.github/
+.pytest_cache/
+**/__pycache__/
+frontend/node_modules/
+README.md
