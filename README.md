@@ -1,5 +1,12 @@
 # QuotaLens: B2B Pipeline Intelligence & Deal-Risk Command Center
 
+[![QuotaLens CI](https://github.com/DavinGhani/quotalens/actions/workflows/ci.yml/badge.svg)](https://github.com/DavinGhani/quotalens/actions/workflows/ci.yml)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-quotalens--six.vercel.app-2563EB?style=flat)](https://quotalens-six.vercel.app)
+[![Holdout ROC-AUC](https://img.shields.io/badge/Holdout%20ROC--AUC-0.930-059669?style=flat)](#holdout-model-benchmarks)
+[![Runtime Bundle](https://img.shields.io/badge/Python%20Runtime-%3C%2035%20MB%20Pure%20Python-4F46E5?style=flat)](#key-engineering-trade-offs)
+
+**Live Demo:** https://quotalens-six.vercel.app *(Public `DRY_RUN` mode backed by Turso Cloud SQLite + Live Google Gemini Playbooks)*
+
 QuotaLens is a serverless Go-To-Market (GTM) & Revenue Operations intelligence platform that sits on top of a B2B CRM. It replaces static, optimistic CRM stage weights with **calibrated win-probability predictions** (LightGBM + Platt Scaling), explains every deal's risk profile via **exact TreeSHAP**, generates **AI-assisted Rescue Playbooks**, and closes the loop with **idempotent HubSpot CRM v3 write-back** and **Discord Deal Desk escalations**.
 
 > **Design Principle (GTM Systems Architecture):** The CRM remains the **System of Record** (where Account Executives manage stages and activities). QuotaLens operates as the **System of Intelligence & Action**, scoring pipeline risk, quantifying forecast bias, and syncing structured custom properties, follow-up tasks, and Slack/Discord alerts back into operational tools with full auditability.
@@ -16,6 +23,24 @@ QuotaLens addresses four operational RevOps workflows:
 2. **Deal Inspection, Explainability & What-If Simulation (`/deals`):** Breaks down any opportunity's win probability into plain-English **SHAP probability drivers**, provides a **Paginated 200-Deal Pipeline Explorer**, and includes a real-time **What-If Simulator** (with one-click rescue presets) that recalculates win probability, expected revenue delta, and SHAP bars without mutating the database.
 3. **AI Rescue Playbook & Closed-Loop CRM Actions (`/deals/:dealId`):** Generates a structured diagnosis, 3 tactical AE action steps, and a copy-ready re-engagement email via **Google Gemini REST API** (`gemini-3.5-flash-lite`, with deterministic `rule_based_fallback` when offline or quota-limited), then pushes scores + associated follow-up Tasks to **HubSpot CRM v3** and escalates High Risk deals to **Discord**.
 4. **Batch CSV Scoring (`/batch`) & Sync Audit Logs (`/logs`):** Scores uploaded CRM CSV exports (up to 500 rows) or a built-in 50-deal holdout sample in one request with downloadable forecast CSV output, and records every CRM/webhook dispatch with SHA-256 idempotency keys and a JSON payload inspector drawer.
+
+---
+
+## Live Closed-Loop Integration Proof
+
+Verified end-to-end in `LIVE` mode on deal `RP-1094` (**Newton and Sons**, `$613,496`, `0.4%` calibrated win probability, `High Risk`), with full audit trails persisted in Turso Cloud SQLite (`/logs`):
+
+### 1. HubSpot CRM v3 Write-Back (Custom Properties + Associated Rescue Task)
+
+Synced directly to HubSpot Deal ID `384759980771` (`HTTP 201`), updating custom deal properties (`ml_win_probability`, `risk_tier`, `top_risk_driver`) and attaching a High-priority Rescue Playbook Task via HubSpot CRM v3 Task-to-Deal association (`associationTypeId: 216`). Subsequent duplicate clicks return `DUPLICATE_SKIPPED` via deterministic SHA-256 idempotency key.
+
+![HubSpot Live Sync: Deal and Associated Rescue Task](assets/screenshots/hubspot-live-sync.jpg)
+
+### 2. Discord Deal Desk Rich Embed Escalation
+
+Dispatched to `#revops-deal-desk` (`HTTP 204`) with color-coded risk severity, deal metadata, Top 2 SHAP risk drivers in probability percentage impact, and AE escalation context.
+
+![Discord Live Escalation: Rich Embed Alert](assets/screenshots/discord-live-alert.png)
 
 ---
 
